@@ -1,0 +1,2 @@
+perf_model/l1_dcache/cache_size = 32,64,128
+perf_model/l1_dcache/associativity = 2,4,8

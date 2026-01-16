@@ -1,0 +1,12 @@
+explorer
+analyzer
+
+results/
+
+*.log
+*.sqlite3
+
+*.o
+
+manual_test/
+summary.csv
